@@ -69,7 +69,7 @@ const NewsSection = () => {
         },
     };
 
-    const { title, readMore, dir, items, categories } =
+    const { title, readMore, items, categories } =
     translations[lang ] || translations.en;
 
     const filteredItems =

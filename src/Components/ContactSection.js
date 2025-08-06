@@ -14,7 +14,7 @@ const ContactSection = () => {
             >
                 {/* SVG Section */}
                 <div className="w-full md:w-1/2" data-aos="zoom-in">
-                    <img src={pic} className="w-full h-auto" />
+                    <img alt="img" src={pic} className="w-full h-auto" />
                 </div>
 
                 {/* Form Section */}

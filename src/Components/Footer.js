@@ -48,13 +48,13 @@ const Footer = () => {
 
                 {/* Social Links */}
                 <div className="flex justify-center md:justify-end items-center gap-6" data-aos="fade-up" data-aos-delay="200">
-                    <a href="#" aria-label="Pinterest" className="hover:opacity-70 transition">
+                    <a href="/" aria-disabled="true" aria-label="Pinterest" className="hover:opacity-70 transition">
                         <img src={pin} alt="Pinterest" className="w-20 h-20" />
                     </a>
-                    <a href="#" aria-label="Instagram" className="hover:opacity-70 transition">
+                    <a href="/" aria-disabled="true" aria-label="Instagram" className="hover:opacity-70 transition">
                         <img src={ins} alt="Instagram" className="w-20 h-20" />
                     </a>
-                    <a href="#" aria-label="WhatsApp" className="hover:opacity-70 transition">
+                    <a href="/" aria-disabled="true" aria-label="WhatsApp" className="hover:opacity-70 transition">
                         <img src={wah} alt="WhatsApp" className="w-20 h-20" />
                     </a>
                 </div>
